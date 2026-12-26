@@ -1,3 +1,4 @@
+// CompareBuy spending chart component
 export default function BarChart({ data = [], formatValue = (v) => String(v), orientation = 'horizontal', color = 'var(--accent)' }) {
   if (data.length === 0) {
     return <div className="chart-empty">No data available for this chart.</div>;
