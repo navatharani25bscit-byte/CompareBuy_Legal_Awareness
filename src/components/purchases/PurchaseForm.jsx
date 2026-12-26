@@ -1,3 +1,4 @@
+// CompareBuy purchase form component
 import { useEffect, useMemo, useState } from 'react';
 import { Save, RotateCcw, PlusCircle, AlertCircle } from 'lucide-react';
 import { Field, Input, Select, Textarea, Checkbox } from '../ui/Field.jsx';
