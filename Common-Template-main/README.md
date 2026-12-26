@@ -8,3 +8,8 @@
 - Protect user information
 - Store purchase records securely
 - Provide reliable product information
+## Objectives
+- Help users compare product prices
+- Encourage smart shopping
+- Improve consumer rights awareness
+- Support informed purchasing decision
