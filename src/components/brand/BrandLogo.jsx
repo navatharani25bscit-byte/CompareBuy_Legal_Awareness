@@ -1,3 +1,4 @@
+// CompareBuy brand logo component
 import { useId } from 'react';
 
 export default function BrandLogo({ size = 44, className = '' }) {
