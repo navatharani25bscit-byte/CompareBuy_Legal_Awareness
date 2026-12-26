@@ -1,3 +1,4 @@
+// CompareBuy top navigation component
 import { Menu, Plus, Sun, Moon, ShieldCheck, Scale } from 'lucide-react';
 import { PAGE_TITLES } from '../../config/navigation.js';
 import { JURISDICTIONS } from '../../data/constants.js';
