@@ -28,3 +28,9 @@
 - Browsing: Chrome or any modern browser
 - Internet connection
 - Node.js and npm
+## Application Workflow
+- Open the application
+- Search or add product details
+- Compare available prices
+- Save purchase records
+- View results and consumer rights information
