@@ -1,3 +1,4 @@
+// CompareBuy application homepage
 import { AppProvider, useApp } from './context/AppContext.jsx';
 import AppShell from './components/layout/AppShell.jsx';
 import HomePage from './pages/HomePagewelcome.jsx';
