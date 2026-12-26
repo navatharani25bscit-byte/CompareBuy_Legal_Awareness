@@ -1,3 +1,4 @@
+// CompareBuy application layout component
 import { useState } from 'react';
 import Sidebar from './Sidebar.jsx';
 import Topbar from './Topbar.jsx';
