@@ -15,7 +15,7 @@ import AboutUsPage from './pages/AboutUsPage.jsx';
 import ContactPage from './pages/ContactPage.jsx';
 import RegistrationPage from './pages/RegistrationPage.jsx';
 import LoginPage from './pages/LoginPage.jsx';
-
+// Product comparison application
 const PAGES = {
   dashboard: DashboardPage,
   add: AddPurchasePage,
