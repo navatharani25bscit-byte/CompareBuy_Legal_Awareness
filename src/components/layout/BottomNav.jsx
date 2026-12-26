@@ -1,3 +1,4 @@
+// CompareBuy bottom navigation component
 import { useState } from 'react';
 import { Home, PlusCircle, Scale, History, MoreHorizontal, X, UserCog } from 'lucide-react';
 import { NAV_ITEMS, EXTRA_NAV_ITEMS } from '../../config/navigation.js';
