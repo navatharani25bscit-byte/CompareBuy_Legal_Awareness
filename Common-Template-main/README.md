@@ -18,3 +18,8 @@
 - Helps compare product prices
 - Tracks purchase information
 - Promotes consumer awareness
+## Future Scope
+- Add more product categories
+- Improve comparison features
+- Expand consumer awareness resource
+- Enhance  application performance
