@@ -1,3 +1,4 @@
+// CompareBuy calculation breakdown component
 import { formatMoney } from '../../utils/format.js';
 import { UNIT_MAP } from '../../data/constants.js';
 
