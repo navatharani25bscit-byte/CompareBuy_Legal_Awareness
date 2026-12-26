@@ -1,3 +1,4 @@
+// CompareBuy donut chart component
 export default function DonutChart({ data = [], formatValue = (v) => String(v), centerLabel = 'Total' }) {
   const total = data.reduce((sum, item) => sum + (Number(item.value) || 0), 0);
   const radius = 66;
