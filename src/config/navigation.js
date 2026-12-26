@@ -1,3 +1,4 @@
+// CompareBuy navigation data
 import {
   Home, LayoutDashboard, PlusCircle, Scale, History, Heart, BarChart3,
   BookOpenCheck, MessageSquareWarning, Info, Mail, UserCog
