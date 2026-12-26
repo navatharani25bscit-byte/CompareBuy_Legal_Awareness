@@ -1,3 +1,4 @@
+// CompareBuy application constant
 export const CATEGORIES = [
   { id: 'groceries', label: 'Groceries', color: '#0d9488', icon: 'ShoppingBasket' },
   { id: 'electronics', label: 'Electronics', color: '#4f46e5', icon: 'Laptop' },
