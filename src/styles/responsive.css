@@ -1,3 +1,4 @@
+/* CompareBuy responsive design */
 @media (max-width: 1240px) {
   .quick-action-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
