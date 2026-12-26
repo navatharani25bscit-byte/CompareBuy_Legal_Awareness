@@ -1,3 +1,4 @@
+// CompareBuy sample purchase data
 import { todayISO } from '../utils/format.js';
 import { calculatePurchase } from '../utils/calculations.js';
 
