@@ -13,3 +13,8 @@
 - Encourage smart shopping
 - Improve consumer rights awareness
 - Support informed purchasing decision
+## Benefits
+- Saces shopping time
+- Helps compare product prices
+- Tracks purchase information
+- Promotes consumer awareness
