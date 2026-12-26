@@ -1,3 +1,4 @@
+// Compare purchase detail modal component
 import { Pencil, Copy, Trash2, Scale } from 'lucide-react';
 import Modal from '../ui/Modal.jsx';
 import Button from '../ui/Button.jsx';
