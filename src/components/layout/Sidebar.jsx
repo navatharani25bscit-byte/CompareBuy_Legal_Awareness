@@ -1,3 +1,4 @@
+// CompareBuy sidebar component
 import { ShieldCheck, X, Sun, Moon, ExternalLink, UserPlus } from 'lucide-react';
 import BrandLogo from '../brand/BrandLogo.jsx';
 import { ALL_NAV_ITEMS } from '../../config/navigation.js';
