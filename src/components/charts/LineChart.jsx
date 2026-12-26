@@ -1,3 +1,4 @@
+// CompareBuy line chart component
 import { formatMonthLabel } from '../../utils/calculations.js';
 
 export default function LineChart({ series = [], formatValue = (v) => String(v) }) {
