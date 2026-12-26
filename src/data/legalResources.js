@@ -1,3 +1,4 @@
+// CompareBuy legal resources
 export const OFFICIAL_RESOURCES = {
   us: [
     {
