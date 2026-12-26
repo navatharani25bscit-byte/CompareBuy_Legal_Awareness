@@ -16,6 +16,7 @@ import ContactPage from './pages/ContactPage.jsx';
 import RegistrationPage from './pages/RegistrationPage.jsx';
 import LoginPage from './pages/LoginPage.jsx';
 // Product comparison application
+// Purchase management module
 const PAGES = {
   dashboard: DashboardPage,
   add: AddPurchasePage,
