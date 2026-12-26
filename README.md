@@ -1,4 +1,8 @@
 # CompareBuy - Legal Awareness
+# App Details
+- **App Name:** CompareBuy - Legal Awareness
+- **App ID:** com.comparebuy.app
+- **Platform:** Web and Android
 ### Compare Smarter. Buy with Confidence.
 CompareBuy is a smart product price comparison and consumer awareness application that helps users make informed purchasing decisions and understand their consumer rights in India.
 ## Features
@@ -9,6 +13,12 @@ CompareBuy is a smart product price comparison and consumer awareness applicatio
 - Wishlist management
 - Consumer right awareness
 - Complaint guidance and support
+## Technical Flow
+- User Input - Search product and enter purchase details
+- Data Processing - Process product and price information
+- Price Comparison - Compare prices across shops
+- Data Storage - Save purchase records
+- Output - Display results and consumer rights information
 ## Technologies Used
 - React.js
 - JavaScript
@@ -19,6 +29,11 @@ CompareBuy is a smart product price comparison and consumer awareness applicatio
 ## Platform
 - Web Application
 - Android Application
+## End User
+- Online shoppers
+- Product buyers
+- Regular consumers
+- People seeking consumer rights awareness
 ## Getting Started 
 Clone the repository:
       git clone
