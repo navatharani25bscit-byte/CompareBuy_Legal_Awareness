@@ -1,3 +1,4 @@
+// CompareBuy complaint data
 export const ESCALATION_STEPS = [
   {
     id: 'evidence',
