@@ -1,6 +1,6 @@
 import { AppProvider, useApp } from './context/AppContext.jsx';
 import AppShell from './components/layout/AppShell.jsx';
-import HomePage from './pages/HomePage.jsx';
+import HomePage from './pages/HomePagewelcome.jsx';
 import DashboardPage from './pages/DashboardPage.jsx';
 import AddPurchasePage from './pages/AddPurchasePage.jsx';
 import ComparePage from './pages/ComparePage.jsx';
