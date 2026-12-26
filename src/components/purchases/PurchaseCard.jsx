@@ -1,3 +1,4 @@
+// CompareBuy purchase card component
 import { Eye, Pencil, Copy, Trash2, Scale, AlertTriangle } from 'lucide-react';
 import { CATEGORY_MAP } from '../../data/constants.js';
 import { formatDate, formatMoney, formatNumber } from '../../utils/format.js';
