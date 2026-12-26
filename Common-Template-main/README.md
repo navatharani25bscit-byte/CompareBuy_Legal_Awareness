@@ -23,3 +23,8 @@
 - Improve comparison features
 - Expand consumer awareness resource
 - Enhance  application performance
+## System Requirements
+- Operating System: Window / Android
+- Browsing: Chrome or any modern browser
+- Internet connection
+- Node.js and npm
